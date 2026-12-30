@@ -33,3 +33,12 @@ local-epochs = 1
 learning-rate = 0.1
 batch-size = 32
 save-model = false
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
